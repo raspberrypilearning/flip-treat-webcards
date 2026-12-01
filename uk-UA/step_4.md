@@ -137,7 +137,7 @@ line_number_start: 1
 line_highlights: 5-6, 9-10, 12-13
 ----------------------------------------------------------------------
 
-/\* Set up colour palette and fonts using variables \*/
+/\* Налаштуй палітру кольорів і шрифти за допомогою змінних \*/
 
 :root {
 \--primary: #ffffff;
